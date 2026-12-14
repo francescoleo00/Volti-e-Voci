@@ -41,6 +41,6 @@ e copiato in `Script/CREMA-D/`.
 
 I risultati sono mostrati nella presentazione.
 
-#
+##
 
 **Come abbiamo usato l'AI**: per aiutarci nella scrittura del codice Python. Non è stato utilizzato per l'analisi critica dei risultati e decisioni sulle scelte progettuali.
